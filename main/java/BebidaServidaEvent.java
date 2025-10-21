@@ -1,0 +1,1 @@
+public record BebidaServidaEvent(String mesaId, String bebida) {}
